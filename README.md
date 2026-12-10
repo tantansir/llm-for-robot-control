@@ -7,6 +7,7 @@
 This repository accompanies the survey *From Planner to Policy*. The survey reviews how large language models (LLMs), vision-language models (VLMs), and vision-language-action (VLA) models control robots, organized by the action interface: the variable through which the model's output enters the robot control stack, together with the executor that turns it into motor commands. Each interface is described by four descriptors: abstraction level, representation, composition operator, and invocation timing.
 
 - **Project page:** https://tantansir.github.io/llm-for-robot-control/
+- **Paper:** [PDF](https://tantansir.github.io/llm-for-robot-control/From_Planner_to_Policy.pdf) (66 pages)
 - **Paper list:** the 221 systems catalogued in Appendix B of the survey, with their interface codes ([below](#paper-list)).
 - **Reporting matrix:** of 54 representative systems, 27 report a time quantity for the loop that contains the language model, 23 report model calls or tokens, and 4 report a monetary cost (Table 8 of the survey).
 
