@@ -308,7 +308,8 @@ Codes: **Level/role** is the abstraction level of the emitted variable for comma
   title  = {From Planner to Policy: A Survey of Large Language Models for Robot Control},
   author = {Tan, Kaizhen},
   year   = {2026},
-  note   = {Project page: https://tantansir.github.io/llm-for-robot-control/}
+  note   = {Preprint},
+  url    = {https://tantansir.github.io/llm-for-robot-control/}
 }
 ```
 
