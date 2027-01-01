@@ -305,11 +305,12 @@ Codes: **Level/role** is the abstraction level of the emitted variable for comma
 
 ```bibtex
 @misc{tan2026plannerpolicy,
-  title  = {From Planner to Policy: A Survey of Large Language Models for Robot Control},
-  author = {Tan, Kaizhen},
-  year   = {2026},
-  note   = {Preprint},
-  url    = {https://tantansir.github.io/llm-for-robot-control/}
+  title        = {{From Planner to Policy: A Survey of Large Language Models for Robot Control}},
+  author       = {Tan, Kaizhen},
+  year         = {2026},
+  month        = oct,
+  howpublished = {\url{https://tantansir.github.io/llm-for-robot-control/}},
+  note         = {Preprint}
 }
 ```
 
